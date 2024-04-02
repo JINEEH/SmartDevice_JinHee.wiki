@@ -6,6 +6,6 @@ Welcome to the JINEEH wiki!
 * [1주차](https://github.com/JINEEH/JINEEH/wiki/1%EC%A3%BC%EC%B0%A8)
 * [2주차](https://github.com/JINEEH/JINEEH/wiki/2%EC%A3%BC%EC%B0%A8)
 * [3주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/3%EC%A3%BC%EC%B0%A8)
-
+* [4주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/4%EC%A3%BC%EC%B0%A8)
 
 
