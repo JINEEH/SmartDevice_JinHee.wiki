@@ -8,5 +8,6 @@ Welcome to the JINEEH wiki!
 * [3주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/3%EC%A3%BC%EC%B0%A8)
 * [4주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/4%EC%A3%BC%EC%B0%A8)
 * [5주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/5%EC%A3%BC%EC%B0%A8)
+* [7주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/7%EC%A3%BC%EC%B0%A8)
 
 
