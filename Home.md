@@ -12,6 +12,6 @@ Welcome to the JINEEH wiki!
 * [8주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/8%EC%A3%BC%EC%B0%A8)
 
 ## 9~16주차
-* [10주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/10%EC%A3%BC%EC%B0%A8)
+* [10주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week-10-_-MQTT)
 * [11주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/11%EC%A3%BC%EC%B0%A8)
 
