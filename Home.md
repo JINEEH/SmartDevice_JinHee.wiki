@@ -3,15 +3,15 @@ Welcome to the JINEEH wiki!
 # Smart Device(2024‐1)
 
 ## 1~8주차
-* [1주차](https://github.com/JINEEH/JINEEH/wiki/1%EC%A3%BC%EC%B0%A8)
-* [2주차](https://github.com/JINEEH/JINEEH/wiki/2%EC%A3%BC%EC%B0%A8)
-* [3주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/3%EC%A3%BC%EC%B0%A8)
-* [4주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/4%EC%A3%BC%EC%B0%A8)
-* [5주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/5%EC%A3%BC%EC%B0%A8)
-* [7주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/7%EC%A3%BC%EC%B0%A8)
+* [1주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week_1-(IoT))
+* [2주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week_2-(Arduino-IDE))
+* [3주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week_3-(GPIO))
+* [4주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week_4-(BLE))
+* [5주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week_5-(Web-server%E2%80%901))
+* [7주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week_7-(Web-server%E2%80%902))
 * [8주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week_8-(IP&DNS))
 
 ## 9~16주차
-* [10주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week-10-_-MQTT)
-* [11주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/11%EC%A3%BC%EC%B0%A8)
+* [10주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week__10-(MQTT))
+* [11주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week__11-(Firebase))
 
