@@ -14,4 +14,5 @@ Welcome to the JINEEH wiki!
 ## 9~16주차
 * [10주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week__10-(MQTT))
 * [11주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week__11-(Firebase))
+* [12주차](https://github.com/JINEEH/SmartDevice_JinHee/wiki/week__12-(ArduinoCloud&NTP))
 
