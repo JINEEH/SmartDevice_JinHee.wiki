@@ -328,8 +328,7 @@ void loop() {
 }
 ```
 * 실습 결과
-
-![11주차 7-3](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/d2cc757a-3de8-421c-b6d2-1a229741c942)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/d2cc757a-3de8-421c-b6d2-1a229741c942" width="800" height="500"/>
 
 ## 4-3. Firebase를 활용한 빛 감지 센서값 변화량 실시간 확인
 *  <ESP32-LIGHT-SENSOR> 프로젝트 생성 후 앱(Light-Sensor-Web-App) 등록 및 script 복사
