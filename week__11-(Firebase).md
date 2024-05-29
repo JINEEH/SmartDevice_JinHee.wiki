@@ -16,10 +16,10 @@
 ![11주차 Firebase-1](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/5de48409-514a-455c-bf19-db245afb8522)
 
 * 프로젝트 이름 <ESP32-LED> 입력 후 빌드->Realtime Database->데이터베이스 만들기
-![11주차 Firebase-2](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/8254ee05-22e2-49d3-97ad-d6aedcc52378)
-![11주차 Firebase-3](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/537f6255-a71b-4705-9ad8-4a478fe3b2db)
-![11주차 Firebase-4](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/377408f3-a37d-4baa-b88e-db3637fbc650)
-![11주차 Firebase-5](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/7c09b026-eaa7-4a68-ba97-44cae8ae565a)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/8254ee05-22e2-49d3-97ad-d6aedcc52378" width="400" height="500"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/537f6255-a71b-4705-9ad8-4a478fe3b2db" width="400" height="500"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/377408f3-a37d-4baa-b88e-db3637fbc650" width="400" height="500"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/7c09b026-eaa7-4a68-ba97-44cae8ae565a" width="400" height="500"/>
 
 * 데이터베이스 서버의 위치(미국) 및 테스트 모드 설정 후 데이터베이스 URL 복사 및 읽기, 쓰기 규칙 설정
 
