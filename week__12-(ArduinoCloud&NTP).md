@@ -15,22 +15,23 @@
 
 ![12주차 8-1(2)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/4beb2422-9f6b-46ff-93a4-aa7a8177f0b9)
 
-* 프로젝트 이름 변경(ESP32) 및 led_state와 temperature 추가하기(ADD)
+* 프로젝트 이름 변경(ESP32)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/fbeb7f44-256d-4132-8c36-4f576d05cfa8" width="800" height="500"/>
 
-![12주차 8-1(3)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/fbeb7f44-256d-4132-8c36-4f576d05cfa8)
-![12주차 8-1(4)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/dfb59695-3ba0-49cc-bea4-3ecfe452693c)
-![12주차 8-1(5)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/077810ff-b502-49e1-987c-bdc62ce00786)
+* led_state와 temperature 추가하기(ADD)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/dfb59695-3ba0-49cc-bea4-3ecfe452693c" width="400" height="500"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/077810ff-b502-49e1-987c-bdc62ce00786" width="400" height="500"/>
 
 * 디바이스와 네트워크 설정
-![12주차 8-1(6)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/53aaba3e-8f6c-4e52-9b14-5219900470d1)
-![12주차 8-1(7)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/ec07db94-1fa2-4597-a55c-d95615e92d97)
-![12주차 8-1(8)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/19487c19-fed4-4b08-95bb-c8a426bc2492)
-![12주차 8-1(9)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/2d9dfb9e-b659-4395-b32a-01a015505641)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/53aaba3e-8f6c-4e52-9b14-5219900470d1" width="800" height="500"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/ec07db94-1fa2-4597-a55c-d95615e92d97" width="800" height="500"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/19487c19-fed4-4b08-95bb-c8a426bc2492" width="800" height="500"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/2d9dfb9e-b659-4395-b32a-01a015505641" width="800" height="500"/>
 
 * Secret Key copy 후 네트워크 연결 설정에 입력
 
-![12주차 8-1(10)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/59eefef3-d055-4eb5-8ef4-57ea546c5613)
-![12주차 8-1(11)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/bf40601f-1234-4000-88f5-687d7b1d27cf)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/59eefef3-d055-4eb5-8ef4-57ea546c5613" width="500" height="500"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/bf40601f-1234-4000-88f5-687d7b1d27cf" width="600" height="500"/>
 
 * Sketch 탭에서 ".ino" 파일에 실행코드 업로드 후 Dashboard에 액세스하기
 
@@ -119,21 +120,21 @@ https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/26e9edb2-c967-4048
          - Stratum 1: Stratum 0 장치와 직접 연결된 NTP 서버
          - Stratum 2: Stratum 1 서버와 동기화된 서버들
          - Stratum 2~15: NTP 서버를 경유할 때 마다 Stratum 1씩 증가하며 Stratum 2부터는 계층적 트리 구조를 형성함
-![12주차 NTP 계층](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/e11bf63d-5d06-4659-88f4-e2d030ba96d1)
+
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/e11bf63d-5d06-4659-88f4-e2d030ba96d1" width="700" height="400"/>
 
 * 1이 최상위 서버이며 NTP 서버들이 연결될수록 숫자가 증가함
 
-![12주차 NTP 계층(2)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b6a3760c-bd7e-4311-8a7f-9b65d56e00a6)
-
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b6a3760c-bd7e-4311-8a7f-9b65d56e00a6" width="700" height="400"/>
 
     3-3. NTP 서버에서 시간을 가져와 OLED 디스플레이에 표시하는 실습
          - 실습 준비물: ESP32, ESP32 확장 실드, OLED 디스플레이, 점퍼 케이블
          - Adafruit SSD1306 라이브러리 설치(Adafruit GFX 라이브러리 포함하여 전체 설치)
 
 * ESP32 회로 연결
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/c1f64b3f-d279-4a72-8583-6a487e00486c" width="700" height="400"/>
 
-![image](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/c1f64b3f-d279-4a72-8583-6a487e00486c)
-
+* 실행 코드(9-1)
 ```
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
@@ -178,15 +179,13 @@ void loop() {
 ```
 
 * 실습 결과
-
-![12주차 9-1](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/da7123ba-8f91-4a44-8c29-0deb4be8e012)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/da7123ba-8f91-4a44-8c29-0deb4be8e012" width="750" height="450"/>
 
 *  display.println(" "); 에 변화를 준 다른 결과
-
-![12주차 9-1(20](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/a673fe01-cad9-4671-88db-f271c02652e4)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/a673fe01-cad9-4671-88db-f271c02652e4" width="750" height="450"/>
 
 * 시간 동기화하여 디지털 시계 구현(네트워크 설정 필요)
-* 실행 코드
+* 실행 코드(9-2)
 ```
 #include <WiFi.h>  // WiFi 통신을 위한 라이브러리
 #include <time.h>  // 시간과 관련된 함수를 위한 라이브러리
