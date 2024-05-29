@@ -11,7 +11,8 @@
 * 외부 LED 켜고 끄기(디지털 출력)
 * 준비물: ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블 3개
 
-![스마디 3주차 실습1](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/2848930c-90d5-4194-87ec-f608f2946b1e)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/2848930c-90d5-4194-87ec-f608f2946b1e" width="600" height="450"/>
+
 * 실행 코드
 ```
 const int ledPin = 4; //led 핀 번호 설정
@@ -36,7 +37,8 @@ void loop() {
 * 외부 LED 켜고 끄기(아날로그 출력)
 * 준비물: ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블 3개
 
-![스마디 3주차 실습1](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/2848930c-90d5-4194-87ec-f608f2946b1e)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/2848930c-90d5-4194-87ec-f608f2946b1e" width="600" height="450"/>
+
 * 실행 코드
 ```
 const int ledPin = 4;
@@ -64,7 +66,8 @@ void loop() {
 * 외부 LED 켜고 끄기(디지털 입력, 버튼 사용)
 * 준비물: ESP32, ESP32 확장 실드, LED 모듈, 버튼 모듈, 점퍼 케이블 6개
 
-![스마디 3주차 실습3jpg](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/27f886f1-f54b-4970-8d33-148713e55387)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/27f886f1-f54b-4970-8d33-148713e55387" width="600" height="450"/>
+
 * 실행 코드
 ```
 const int buttonPin = 33;
@@ -93,8 +96,8 @@ void loop() {
 * 외부 LED 켜고 끄기(아날로그 입력, 가변 저항)
 * 준비물: ESP32, ESP32 확장 실드, LED 모듈, 가변 저 모듈, 점퍼 케이블 6개
 
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/acc79396-b497-4ae3-a682-88fd1accd475" width="600" height="450"/>
 
-![스마디 3주차 실습4](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/acc79396-b497-4ae3-a682-88fd1accd475)
 * 실행 코드
 ```
 const int potPin = 34;
@@ -130,10 +133,11 @@ void loop() {
 ## 8. 시각 자료
 * ESP32 Devkit
 
-![ESP32 devkit](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/3d7d714f-5e2b-4918-8079-cea5b0cb5bab)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/3d7d714f-5e2b-4918-8079-cea5b0cb5bab" width="600" height="350"/>
+
 * DAC와 PWM 비교
 
-![image](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/d15359f2-d129-4d2d-894f-efc01efb7365)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/d15359f2-d129-4d2d-894f-efc01efb7365" width="600" height="350"/>
 
 ## 9. 참고 영상
 * [실습 2 밝기 제어](https://www.youtube.com/watch?v=CIRqmGw4Pf4)
