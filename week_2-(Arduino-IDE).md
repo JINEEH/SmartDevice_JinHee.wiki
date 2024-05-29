@@ -2,7 +2,6 @@
 ## 1. 아두이노 IDE 설치
 ### 1-1. 프로그램 다운로드
 * [아두이노 IDE](https://www.arduino.cc/en/software)에서 각자 OS에 맞게 다운로드
-
 ![IDE1](https://github.com/JINEEH/JINEEH/assets/100738657/633cc8df-40c9-408d-af19-ade43995f209)
 * Just Download만 클릭하여 다운
 ![IDE2](https://github.com/JINEEH/JINEEH/assets/100738657/af4fa436-606a-4ec9-9ddb-53b53e1030bd)
