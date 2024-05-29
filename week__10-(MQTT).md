@@ -197,21 +197,20 @@ float readUltrasonicSensor() {
 
 * "IoT MQTT Panel" 앱 설치
 * Port와 Network protocol 설정
-![KakaoTalk_20240514_211926937_04](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/27910b1a-b3e9-43ce-a46c-d2f316fbec12)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/27910b1a-b3e9-43ce-a46c-d2f316fbec12" width="750" height="700"/>
 
 * "ADD PANEL" 선택
-![KakaoTalk_20240514_211926937_01](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/220e5ad5-b35d-485a-a89b-d5497c8868b2)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/220e5ad5-b35d-485a-a89b-d5497c8868b2" width="750" height="700"/>
 
 * "Text Log" 추가
-![KakaoTalk_20240514_211926937_02](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/6a589c2d-a9f4-4517-893e-f51f971a4be8)
-
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/6a589c2d-a9f4-4517-893e-f51f971a4be8" width="750" height="700"/>
 
 * Panel name, Topic 설정
 * 실행코드의 Topic과 일치시키기
-![KakaoTalk_20240514_211926937_03](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/254b580c-6d10-43a3-b09e-71274e1d46c3)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/254b580c-6d10-43a3-b09e-71274e1d46c3" width="750" height="700"/>
 
 * Panel 크기 조정
-![KakaoTalk_20240514_211926937_05](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/ba37f1b1-30c2-4b21-9ed3-9d675592c32d)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/ba37f1b1-30c2-4b21-9ed3-9d675592c32d" width="750" height="700"/>
 
 * 실행 결과
 
@@ -336,22 +335,22 @@ void reconnect(){
 }
 ```
 *  "IoT MQTT Panel" 앱에서 대시보드 추가
-![KakaoTalk_20240514_213554911](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/7e979449-8cef-4ce8-9782-d297b742d1e2)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/7e979449-8cef-4ce8-9782-d297b742d1e2" width="750" height="700"/>
 
 * Switch panel 추가
-![KakaoTalk_20240514_213554911_01](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b35a3e09-b80d-48a9-b6df-384eaa7f3327)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b35a3e09-b80d-48a9-b6df-384eaa7f3327" width="750" height="700"/>
 
 * 실행코드의 Topic과 일치시키기
 * switch icon 설정
-![KakaoTalk_20240514_214024716](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/e30b1524-f585-4895-88e9-91b3d04136f1)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/e30b1524-f585-4895-88e9-91b3d04136f1" width="750" height="700"/>
 
 * 실행 결과
 
 https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/0b460a23-2017-4a9b-abf8-cb5488bc2185
 
 ## 7. MQTT와 HTTP 비교
-![10주차 7](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/8e5064cb-8dc9-4703-8805-a7681ea203f1)
-![2-Figure1-1](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/8de1d6c0-c589-48bd-86b5-3fcb7bccd4da)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/8e5064cb-8dc9-4703-8805-a7681ea203f1" width="800" height="450"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/8de1d6c0-c589-48bd-86b5-3fcb7bccd4da" width="800" height="450"/>
 
 
 ## 8. 부가 설명
