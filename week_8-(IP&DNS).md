@@ -20,8 +20,8 @@
 
 ## 5. 사설 IP의 한계
     5-1. 자신의 IP주소를 확인한 후 <IP주소 + /index.php>
-![8주차-IP주소](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b33c7b3d-b08e-44e8-897c-0f9451203324)
-![8주차-IP주소2](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/8cd87828-a66f-47d1-b8cf-e0cffcdf8394)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b33c7b3d-b08e-44e8-897c-0f9451203324" width="450" height="500"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/8cd87828-a66f-47d1-b8cf-e0cffcdf8394" width="450" height="500"/>
 
     5-2. 사설IP 사용시 정상적인 접근이 불가능함
 
