@@ -20,8 +20,8 @@
 
 ## 5. 사설 IP의 한계
     5-1. 자신의 IP주소를 확인한 후 <IP주소 + /index.php>
-<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b33c7b3d-b08e-44e8-897c-0f9451203324" width="450" height="500"/>
-<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/8cd87828-a66f-47d1-b8cf-e0cffcdf8394" width="450" height="500"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b33c7b3d-b08e-44e8-897c-0f9451203324" width="400" height="500"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/8cd87828-a66f-47d1-b8cf-e0cffcdf8394" width="400" height="500"/>
 
     5-2. 사설IP 사용시 정상적인 접근이 불가능함
 
@@ -37,24 +37,22 @@
 
 ## 8. 외부 접속 웹 서버 실습
     8-1. Ngrok 설치 -> Ngrok 인증키 받기
-![8주차-웹서버2](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/951ff231-48cb-47ab-bb70-e181fe9768d1)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/951ff231-48cb-47ab-bb70-e181fe9768d1" width="800" height="500"/>
 
     8-2. <ngrok config add-authtoken 인증키값> 명령은 프롬프트 창에서 실행하여 인증키값 저장
-![8주차-웹서버3](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/e56da106-ae39-443e-a8c9-5f5944fe5e0e)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/e56da106-ae39-443e-a8c9-5f5944fe5e0e" width="800" height="200"/>
 
     8-4. <ngrok tcp 서버IP:서버포트> 명령을 프롬프트 창에서 실행하여 웹서버를 외부로 호스팅
          - 172.20.10.4:80 입력
-![8주차-웹서버4](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/14276413-d0ab-4472-8756-5d4bbb0ed8ff)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/14276413-d0ab-4472-8756-5d4bbb0ed8ff" width="800" height="500"/>
 
     8-5. url을 외부 네트워크에 있는 브라우저 주소창에 입력하여 결과 비교
 
 - 포트포워딩 방식을 사용하여 웹 브라우저에 접근
-
-![8주차-웹서버5](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b24bdfdb-b268-4a69-ba17-48d232fabe2a)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b24bdfdb-b268-4a69-ba17-48d232fabe2a" width="800" height="500"/>
 
 - 기존 IP주소를 사용하여 웹 브라우저에 접근
-
-![8주차-웹서버1](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b60e7ada-57fc-4620-8bc2-6a076f6f6024)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b60e7ada-57fc-4620-8bc2-6a076f6f6024" width="800" height="500"/>
 
 - 실습 코드
 
