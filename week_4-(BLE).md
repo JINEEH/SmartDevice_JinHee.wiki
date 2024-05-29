@@ -11,7 +11,8 @@
                      블루투스에서 중요한 역할을 함
 
     2-3. 페어링: 블루투스 연결, 마스터 기기(스마트폰)와 슬레이브(무선스피커) 기기
-<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/14e17616-06cd-4935-9100-8e5799a8637f" width="480" height="650"/><img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/5c3575af-a054-4be1-9716-88513b4e4ce3" width="480" height="650"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/14e17616-06cd-4935-9100-8e5799a8637f" width="400" height="650"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/5c3575af-a054-4be1-9716-88513b4e4ce3" width="400" height="650"/>
 
     2-4. BLE 정의: 저전력 블루투스(Bluetooth Low Energy)
                   대부분의 시간을 슬립 상태로 유지하기 때문에 전력 소모가 매우 적음
