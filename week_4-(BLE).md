@@ -11,8 +11,8 @@
                      블루투스에서 중요한 역할을 함
 
     2-3. 페어링: 블루투스 연결, 마스터 기기(스마트폰)와 슬레이브(무선스피커) 기기
-![Bluetooth_Technology(스마디 4주차)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/14e17616-06cd-4935-9100-8e5799a8637f)
-![BLE 그림](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/5c3575af-a054-4be1-9716-88513b4e4ce3)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/14e17616-06cd-4935-9100-8e5799a8637f" width="550" height="650"/>
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/5c3575af-a054-4be1-9716-88513b4e4ce3" width="550" height="650"/>
 
     2-4. BLE 정의: 저전력 블루투스(Bluetooth Low Energy)
                   대부분의 시간을 슬립 상태로 유지하기 때문에 전력 소모가 매우 적음
@@ -72,7 +72,7 @@
          AM(Amplitude Modulation): 진폭 변조
                                    반송파의 강약으로 정보를 전달하는 변조방식(라디오, 업무용 무전기 등에 사용) -> SSB(AM의 한 종류, 주파수 대역폭 절감 가능)
                                    낮은 영역대의 주파수를 사용하지만 장애물 방해에도 전송가능
-![주파수대역](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/ed2104de-074a-4f9b-8977-48235cb310cb)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/ed2104de-074a-4f9b-8977-48235cb310cb" width="700" height="450"/>
 
     4-9. 마이크로웨이브: 파장이 짧으며 초단파보다 주파수가 높음(전자레인지, 텔레비전..등등)
          장파: 주파수 30~300kHz, 파장범위는 1000m~10,000m인 전자파(옛날 통신에서는 사용했으나 요즘은 아님)
@@ -83,22 +83,22 @@
 ## 5. 클래식 방식 데이터 송수신 실습
 5-1. 스마트폰 -> ESP32
 * 스마트폰에서 'hi smartdevice' 입력
-![4주차 실습1-1](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/f7c29172-97ff-4b67-82fe-a3cbe673e28e)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/f7c29172-97ff-4b67-82fe-a3cbe673e28e" width="700" height="450"/>
 
 * 시리얼 모니터에 'hi smartdevice' 출력 확인
-![4주차 실습1-2](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/2aea872c-d770-4e0e-a7a8-c5839de35418)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/2aea872c-d770-4e0e-a7a8-c5839de35418" width="700" height="450"/>
 
 5-2. ESP32 -> 스마트폰
 * ESP32에서 'hello smartdevice' 입력
-![4주차 실습1-3](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/253e5ec7-b306-4fd9-87ed-9bb2f039758e)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/253e5ec7-b306-4fd9-87ed-9bb2f039758e" width="700" height="450"/>
 
 * 스마트폰에서 'hello smartdevice' 출력 확인
-![4주차 실습1-4](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/836b18da-6f78-485a-b630-4fd34a049bce)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/836b18da-6f78-485a-b630-4fd34a049bce" width="700" height="450"/>
 
 6. RGB 모듈 제어
 * 준비물: ESP32, ESP32 확장 실드, RGB LED 모듈, 점퍼케이블 4개
 
-![4주차 실습 준비물](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/9ef01bab-910a-4116-916a-55218270449c)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/9ef01bab-910a-4116-916a-55218270449c" width="700" height="450"/>
 
 **LED 색상을 RED로 변경**
 * 실행 코드
@@ -299,14 +299,14 @@ void loop() {
 }
 ```
 * <nRF Connect for Mobile> APP 설치 후 'RGB LED Control'과 연결
-![스마디 4주차 nRF-1](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/628f69af-8927-4f71-bc13-bcc90e303f95)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/628f69af-8927-4f71-bc13-bcc90e303f95" width="750" height="850"/>
 
 * RGB(255,0,0) 입력 후 LED 색상 및 '#FF0000' 확인
-![스마디 4주차 nRF-2](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/011b0d79-9cd2-4171-ab2a-62fec8929e98)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/011b0d79-9cd2-4171-ab2a-62fec8929e98" width="750" height="850"/>
 
-![스마디 4주차 nRF-3](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/cd0999db-a87e-4e04-a9a8-9e05e8d26cb6)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/cd0999db-a87e-4e04-a9a8-9e05e8d26cb6" width="750" height="850"/>
 
-![스마디 4주차 nRF-4](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/64f2d515-f877-4511-9bb7-1cb6cc0213b7)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/64f2d515-f877-4511-9bb7-1cb6cc0213b7" width="750" height="700"/>
 
 
 ## 8. 부가설명
