@@ -33,6 +33,9 @@
 ![12주차 8-1(11)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/bf40601f-1234-4000-88f5-687d7b1d27cf)
 
 * Sketch 탭에서 ".ino" 파일에 실행코드 업로드 후 Dashboard에 액세스하기
+
+![12주차 8-1(추가)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/061f74f9-c323-47e5-9db0-20440929ecfa)
+
 * 외부 LED 조절 가능한 Switch 추가하기
 
 ![12주차 8-1(12)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/9b99b5a4-9c69-4251-aa0a-ad13cfc0db23)
@@ -100,6 +103,11 @@ void onLedStateChange() {
   }
 }
 ```
+* 실슬 결과
+* 외부 LED ON/OFF 제어와 온습도 제어 Chart 확인
+
+https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/26e9edb2-c967-4048-bf5c-b23b316bc32b
+
 
 ## 3. NTP
     3-1. 의미: 네트워크를 통해 컴퓨터 시스템 간의 시간을 동기화하는 프로토콜로 인터넷과 로컬 네트워크에서 사용
