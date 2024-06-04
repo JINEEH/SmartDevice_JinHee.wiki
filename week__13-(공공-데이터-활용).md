@@ -119,7 +119,7 @@ const unsigned char VeryBad [] PROGMEM = {
 
 * 실습 결과
 
-![13주차 10-1(3)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/66ce5b3f-7825-4325-9f72-d2f283c3762e)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/66ce5b3f-7825-4325-9f72-d2f283c3762e" width="750" height="450"/>
 
 ## 3. OLED 실습 2
     3-1. 미세먼지 데이터와 이미지 아이콘을 OLED 디스플레이에 그리기
@@ -360,7 +360,8 @@ String urlencode(String str) {
 
 * 실습 결과
 
-![13주차 10-2](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/1ccbdfa7-4a59-43e2-9062-18b4655b36d6)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/1ccbdfa7-4a59-43e2-9062-18b4655b36d6" width="750" height="450"/>
+
 
 
 
