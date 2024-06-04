@@ -1,4 +1,4 @@
-# 2주차 아두이노 IDE 설치 및 ESP32 내부 LED 구현
+# 아두이노 IDE 설치 및 ESP32 내부 LED 구현
 ## 1. 아두이노 IDE 설치
 ### 1-1. 프로그램 다운로드
 * [아두이노 IDE](https://www.arduino.cc/en/software)에서 각자 OS에 맞게 다운로드
