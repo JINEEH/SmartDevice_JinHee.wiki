@@ -1,4 +1,4 @@
-# 3주차 GPIO 및 외부 LED 구현
+# GPIO 및 외부 LED 구현
 ## 1. 학습 목표
     1-1. ESP32에서 GPIO 사용
 
