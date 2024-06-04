@@ -403,3 +403,10 @@ String urlencode(String str) {
                              - 주어진 문자열이 시작 심벌(루트 노드)로 축약될 수 있으면 올바른 문장으로 판단함
                              - 종류: Shift Reduce Parser, LR Parser
 
+    5-4. REST API(REpresentational State Transfer API): 두 컴퓨터 시스템이 인터넷을 통해 정보를 안전하게 교환할 때 사용하는 인터페이스
+                                                       - 안전하고 신뢰성높은 정보 교환을 지원함
+                                                       - REST 아키텍처 스타일의 원칙: 균일한 인터페이스, 무상태, 계층화 시스템, 캐시 가능성, 온디맨드 코드
+                                                       - 장점: 확장성, 유연성, 독립성 보장 가능
+
+* [REST API 관련 정보 및 참고](https://aws.amazon.com/ko/what-is/restful-api/)
+
