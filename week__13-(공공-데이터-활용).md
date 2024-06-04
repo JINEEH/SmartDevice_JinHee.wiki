@@ -379,6 +379,7 @@ String urlencode(String str) {
 
  [당근마켓 API 관련 기사](https://ditoday.com/%eb%8b%b9%ea%b7%bc%eb%a7%88%ec%bc%93%ec%9d%b4%ec%9a%94-%eb%8b%b9%ea%b7%bc-%ec%a7%80%ec%97%ad%ea%b8%b0%eb%b0%98-%ec%bb%a4%eb%ae%a4%eb%8b%88%ed%8b%b0%ec%a3%a0/)
 * 관련 부분만 발췌
+
 ![13주차 open api 기사 발췌](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/bfd869e5-6fbe-487d-b8e3-39f56b293d8c)
 
 
