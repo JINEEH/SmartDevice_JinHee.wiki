@@ -362,8 +362,42 @@ String urlencode(String str) {
 
 <img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/1ccbdfa7-4a59-43e2-9062-18b4655b36d6" width="750" height="450"/>
 
+## 4. 오픈 API(Open Application Programming Interface)
+    4-1. 의미: 플랫폼 기능 또는 콘텐츠를 외부에서 웹 프로토콜(HTTP)로 호출하여 사용할 수 있게 개방한 API
+         - 누구나 사용할 수 있도록 공개된  API
+         - 이미 갖춰진 정보와 인터페이스를 활용하여 다양한 방법으로 개발 가능
+         - HTTP를 통해 요청받고 XML이나 JSON 형식으로 데이터를 변환 -> 기존 애플리케이션에 새로운 기능 추가 가능
+    4-2. API 의미: 응용 프로그램 인터페이스로 소프트웨어 또는 서비스가 제공하는 기능을 다른 프로그램이 사용할 수 있게 연결할 수 있게 전달
+    4-3. 오픈 소스와 차이점 및 공통점
+         - 차이점: 오픈 API는 응용 프로그램 인터페이스 역할을 하지만 오픈 소스는 공개된 소스 코드 자체를 뜻함
+               - 오픈 API는 서비스 제공자가 설정한 약관에 따라 규제되지만 오픈 소스는 라이선스에 따라 규제됨
+         - 공통점: 공개된 인터페이스와 소스코드를 활용하여 혁신적인 프로그램 개발을 촉진시킴
+               - 공개된 하나의 자원을 통해 여러 결과값을 도출하여 전체적인 기술 발전을 도모함
+* 오픈 API 관련 기사 자료
+
+ [배달 플랫폼 표준 API 연동](https://www.etnews.com/20231114000285)
+
+ [당근마켓 API 관련 기사](https://ditoday.com/%eb%8b%b9%ea%b7%bc%eb%a7%88%ec%bc%93%ec%9d%b4%ec%9a%94-%eb%8b%b9%ea%b7%bc-%ec%a7%80%ec%97%ad%ea%b8%b0%eb%b0%98-%ec%bb%a4%eb%ae%a4%eb%8b%88%ed%8b%b0%ec%a3%a0/)
+* 관련 부분만 발췌
+![13주차 open api 기사 발췌](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/bfd869e5-6fbe-487d-b8e3-39f56b293d8c)
 
 
 
+## 5. 부가 설명
+    5-1. XML(eXtensible Markup Language): 인터넷 웹페이지를 만드는 html을 개선하여 만든 언어
+                                  - XML 문서들은 SGML 문서 형식을 따름
+                                  - 다목적 마크업 언어
+                                  - 주로 다른 종류의 시스템끼리 데이터를 쉽게 주고 받을 수 있으며 html의 한계를 극복함
+                                  - 단순성, 일반성, 인터넷을 통한 사용 가능성 강조
+                                  - 유니코드를 사용하여 전세계 언어를 지원함
 
+    5-2. 파싱(Parsing): 컴퓨터에서 컴파일러 또는 번역기가 원시 부호를 기계어로 번역하는 과정
+                - 문장의 문법적인 구성 또는 구문을 해석(번역)
+                - 하향식 파싱: 문법의 시작부터 끝으로 가면서 분석하며 시작 심벌에서부터 재귀적으로 하위 식별자를 찾아가는 파싱 방식
+                             - 입력 문자열에 대한 좌측 유도 과정
+                             - 상향식 파싱보다는 일반적이지 않음
+                             - 종류: Recursive Descent Parser, Predictive Parser, LL Parser
+                - 상향식 파싱: 터미널 노드로부터 루트쪽으로 파싱 트리를 구성(단말 노드 -> 로트 노드로 파싱 트리 구성)
+                             - 주어진 문자열이 시작 심벌(루트 노드)로 축약될 수 있으면 올바른 문장으로 판단함
+                             - 종류: Shift Reduce Parser, LR Parser
 
