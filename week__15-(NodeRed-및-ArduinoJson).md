@@ -180,4 +180,9 @@ void loop() {
 
 ![15주차 json(5)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b938471f-dd2b-4ca8-b7a3-0158dc2c2f21)
 
+## 6. 토양 습도 센서 실습
+    6-1. JSON 사용하여 14주차 실습 수정
+    6-2. 실습 준비물: ESP32, ESP32 확장 실드, 토양 습도 센서, 점퍼 케이블
+    6-3. 센서 값 해석: 0 ~1500 건조한 토양 / 1500~2000 정상 / 2000이상 물 속
+
 
