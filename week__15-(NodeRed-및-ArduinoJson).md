@@ -1,0 +1,183 @@
+# NodeRed 및 ArduinoJson 활용
+## 1. 학습목표
+    1-1. NodeRed 활용 및 온습도 제어 실습
+    1-2. ArduinoJson 라이브러리 사용 및 토양 습도 센서 실습
+
+## 2. NodeRed
+    2-1. 의미: 
+    2-2. 구성:
+
+## 3. NodeRed 활용
+
+## 4. Json(JavaScript Object Notation)
+    4-1. 의미: 데이터 전송 및 교환을 위한 표준화된 텍스트 형식
+               - 전송하고자 하는 데이터를 속성과 값으로 나열하여 표현
+    4-2. 특징: 웹 브라우저와 웹 서버간의 데이터를 교환할 때 사용
+               - XML에 비해 가볍고 용량을 적게 차지함
+               - 자바스크립트 형식을 따름
+ 
+## 5. ArduinoJson 라이브러리 설치 및 실습
+    5-1. Json 문자열의 데이터 파싱 후의 값 출력
+    5-2. Json 데이터의 길이가 길어지거나 사용할 키 값의 종류가 많아지면 코드가 복잡해지고 가독성이 떨어짐 
+         => 해결방안: ArduinoJson 라이브러리를 사용하여 버퍼 사이즈 확인 및 불필요한 크기 사용 X
+
+* Arduino IDE에서 [Arduinojson] 설치
+
+![15주차 json](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/68d1673b-a40e-4609-a108-3ad4bc9166b1)
+
+* [Arduino Json](https://arduinojson.org/v6/assistant/#/) 에서 Processor, Mode, Input type 설정
+* Processor: ESP32
+* Mode: Deserialize
+* Input type: char[N]
+
+![15주차 json(2)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/589867e3-88e5-40b6-aa18-bf0b588151bd)
+
+* 권장 버퍼 크기 확인
+* 권장 버퍼 사이즈 96으로 확인 가능함
+
+![15주차 json크기할당(1)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/51bba624-cea8-4a25-bd1a-5bcf10ae45d9)
+
+* 실행코드(json(1) 코드 - 크기 할당 96으로 변경해야 업로드 가능)
+```
+#include <ArduinoJson.h>
+void setup() {
+  // Initialize serial port
+  Serial.begin(115200);
+  while (!Serial) continue;
+  delay(3000);
+  // JSON 문서 할당
+  //
+  // 괄호 안의 200은 메모리 풀의 용량(바이트)입니다.
+  // JSON 문서와 일치하도록 이 값을 변경하는 것을 잊지 마십시오.
+  // https://arduinojson.org/v6/assistant 를 사용하여 용량을 계산합니다.
+StaticJsonDocument<96> doc;
+  // StaticJsonDocument<N>은 스택에 메모리를 할당합니다.
+  // 힙에 할당하는 DynamicJsonDocument로 대체할 수 있습니다.
+  // DynamicJsonDocument doc(200);
+  // JSON 입력 문자열.
+  char json[] = R"rawliteral({
+    "token_type":"bearer",
+    "access_token":"c281d73b097",
+    "expires_in":43199,
+    "refresh_token":"0a0c90af08f",
+    "refresh_token_expires_in":5184000,
+    "scope":"account_email profile"
+  })rawliteral";
+  Serial.println(json);
+  // Deserialize the JSON document
+  DeserializationError error = deserializeJson(doc, json);
+  // Test if parsing succeeds.
+  if (error) {
+    Serial.print(F("deserializeJson() failed: "));
+    Serial.println(error.f_str());
+    return;
+  }
+  // Fetch values.
+  const char* access_token = doc["access_token"];
+  const char* refresh_token = doc["refresh_token"];
+  long expires_in = doc["expires_in"];
+  // Print values.
+  Serial.print("Access token : ");
+  Serial.println(access_token);
+  Serial.print("Refresh token : ");
+  Serial.println(refresh_token);
+  Serial.print("Expire time : ");
+  Serial.println(expires_in);
+}
+void loop() {
+  // not used in this example
+}
+```
+
+* 실습 결과
+* 시리얼 모니터를 통해 출력 값 확인
+
+![15주차 json(3)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/6442facc-9acd-48ea-818d-2cebab060690)
+
+* [Arduino Json](https://arduinojson.org/v6/assistant/#/) 에서 Processor, Mode, Input type 설정
+* Processor: ESP32
+* Mode: Serialize
+* Input type: char[N]
+
+![15주차 json(4)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/988d6095-c85d-48b4-9513-798179342145)
+
+* 권장 버퍼 크기 확인
+* 권장 버퍼 사이즈 192로 확인 가능함
+
+![15주차 json크기할당(2)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b5abf500-623f-4640-b537-067154a4514c)
+
+* 실행코드(json(2) 코드 - 크기 할당 192로 변경해야 업로드 가능)
+```
+#include <ArduinoJson.h>
+
+void setup() {
+  // Initialize Serial port
+  Serial.begin(115200);
+  while (!Serial) continue;
+
+  delay(3000);
+
+   // JSON 문서 할당
+   //
+   // 괄호 안의 200은 이 문서에 할당된 RAM입니다.
+   // 요구 사항에 맞게 이 값을 변경하는 것을 잊지 마십시오.
+   // https://arduinojson.org/v6/assistant를 사용하여 용량을 계산합니다.
+  StaticJsonDocument<192> doc;
+
+   // StaticJsonObject는 스택에 메모리를 할당하고,
+   // 힙에 할당하는 DynamicJsonDocument로 대체할 수 있습니다.
+   //
+   // DynamicJsonDocument doc(200);
+
+   // 문서에 값 추가
+  doc["object_type"] = "text";
+  doc["text"] = "텍스트 영역입니다. 최대 " + String(200)+ "자 표시 가능합니다.";
+
+  doc["link"]["web_url"]  = "https://developers.kakao.com";
+  doc["link"]["mobile_web_url"] = "https://developers.kakao.com";
+
+  doc["button_title"] = "바로 확인";
+
+  String jsonString ;
+  String jsonPretyString ;
+
+  // 최소화된 JSON을 생성하여 직렬 포트로 보냅니다.
+  //
+  serializeJson(doc, jsonString);
+  Serial.println(jsonString);
+  // The above line prints:
+  /*
+   { "object_type": "text", "text": "텍스트 영역입니다. 최대 200자 표시 가능합니다.", "link": { "web_url": "https://developers.kakao.com", "mobile_web_url": "https://developers.kakao.com" }, "button_title": "바로 확인" }
+  */
+
+  // Start a new line
+  Serial.println();
+
+  // prettified JSON을 생성하고 직렬 포트로 보냅니다.
+  //
+  serializeJsonPretty(doc, jsonPretyString);
+  Serial.println(jsonPretyString);
+  /*
+   {
+        "object_type": "text",
+        "text": "텍스트 영역입니다. 최대 200자 표시 가능합니다.",
+        "link": {
+            "web_url": "https://developers.kakao.com",
+            "mobile_web_url": "https://developers.kakao.com"
+        },
+        "button_title": "바로 확인"
+    }
+  */
+}
+
+void loop() {
+  // not used in this example
+}
+```
+
+* 실습 결과
+* 시리얼 모니터를 통해 출력 값 확인
+
+![15주차 json(5)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b938471f-dd2b-4ca8-b7a3-0158dc2c2f21)
+
+
