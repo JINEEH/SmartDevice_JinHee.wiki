@@ -220,4 +220,8 @@ void loop() {
     6-2. 실습 준비물: ESP32, ESP32 확장 실드, 토양 습도 센서, 점퍼 케이블
     6-3. 센서 값 해석: 0 ~1500 건조한 토양 / 1500~2000 정상 / 2000이상 물 속
 
+## 7. 부가설명
+* [Node-RED 추가 설명 영상](https://youtu.be/PiyipBc_QTQ?si=GvN5grmTSL6yLu1j)
+* [라즈베리 파이에 Node-RED 설치하는 방법](https://open-support.tistory.com/entry/Raspberry-Pi%EC%97%90-Node-Red-%EC%84%A4%EC%B9%98)
+* [직렬화와 역직렬화 설명 요약](https://youtu.be/MuNXgrKG8HI?si=CIatq6nuFB72IpjT)
 
