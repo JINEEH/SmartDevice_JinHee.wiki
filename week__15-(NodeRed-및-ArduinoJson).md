@@ -39,9 +39,6 @@
 
 ![15주차 nodered(3)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/fde5fe46-662f-410c-92a9-bd53aa1b9da9)
 
-
-
-
 ## 4. Json(JavaScript Object Notation)
     4-1. 의미: 데이터 전송 및 교환을 위한 표준화된 텍스트 형식
                - 전송하고자 하는 데이터를 속성과 값으로 나열하여 표현
@@ -84,7 +81,7 @@ void setup() {
   // 괄호 안의 200은 메모리 풀의 용량(바이트)입니다.
   // JSON 문서와 일치하도록 이 값을 변경하는 것을 잊지 마십시오.
   // https://arduinojson.org/v6/assistant 를 사용하여 용량을 계산합니다.
-StaticJsonDocument<96> doc;
+StaticJsonDocument<96> doc; //크기가 96바이트인 JSON 문서 생성
   // StaticJsonDocument<N>은 스택에 메모리를 할당합니다.
   // 힙에 할당하는 DynamicJsonDocument로 대체할 수 있습니다.
   // DynamicJsonDocument doc(200);
@@ -177,7 +174,7 @@ void setup() {
   String jsonPretyString ;
 
   // 최소화된 JSON을 생성하여 직렬 포트로 보냅니다.
-  //
+  // 객체를 JSON 문자열로 직렬화하여 jsonString에 저장
   serializeJson(doc, jsonString);
   Serial.println(jsonString);
   // The above line prints:
@@ -211,7 +208,7 @@ void loop() {
 ```
 
 * 실습 결과
-* 시리얼 모니터를 통해 출력 값 확인
+* 최소화된 JSON 문자열을 시리얼 모니터를 통해 출력 값 확인
 
 ![15주차 json(5)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/b938471f-dd2b-4ca8-b7a3-0158dc2c2f21)
 
