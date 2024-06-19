@@ -20,7 +20,27 @@
                    - Node.js 설치 후 Node-RED 설치 순서로 진행 
                    - Node-RED 편집기와 Node-RED 대시보드는 인터넷 브라우저를 사용하여 접속 가능
     
-## 3. NodeRed 활용
+## 3. Node-Red 활용
+    3-1. Node-RED 설치 방법
+         - [Node-RED 설치](https://nodejs.org/en) 에 접속하여 윈도우용 Node-RED 다운로드
+         - 다운로드 후 cmd 창에 'npm install -g --unsafe-perm node-red' 입력하여 설치
+         - 설치 후 cmd 창에 'npm install node-red-dashboard' 입력하여 대시보드 설치 또는 Node-RED 접속 후 직접 설치 가능
+         - cmd 창에 'node-red' 입력하여 실행
+         - 주소창에 localhost:1880 입력하여 Node-RED 실행 가능
+
+* Node-RED에서 직접 대시보드 설치하는 방법
+* node-red-dashboard 검색하여 다
+![15주차 nodered(1)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/347e49a9-250e-4b7e-bf59-0815d9f8f118)
+
+![15주차 nodered(2)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/dd426e87-6efd-4789-a872-1748e870315e)
+
+* Node-RED를 사용한 간단한 예제
+* inject와 debug 사용('안녕하세요!' 입력 후 debug 통해 출력 확인)
+
+![15주차 nodered(3)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/fde5fe46-662f-410c-92a9-bd53aa1b9da9)
+
+
+
 
 ## 4. Json(JavaScript Object Notation)
     4-1. 의미: 데이터 전송 및 교환을 위한 표준화된 텍스트 형식
