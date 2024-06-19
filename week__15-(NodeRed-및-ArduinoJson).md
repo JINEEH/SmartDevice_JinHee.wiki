@@ -422,7 +422,7 @@ bool update_access_token() {
 }
 ```
 
-*실습 결과
+* 실습 결과
 * 첫번째 토양 센서 값이 1349로 건조한 토양에 속했으나, 토양에 물을 준 이후인 네번째 토양 센서 값(1786)으로 정상적인 토양 상태로 변화함
 
 <img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/11f62175-8856-45de-8dbd-a846f98c9034" width="750" height="450"/>
