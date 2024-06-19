@@ -271,4 +271,4 @@ bool update_access_token() {
 * 실습 결과
 * 1시간 단위로 토양 센서 값이 카카오톡으로 전송되는 것을 확인
 
-![14주차(실습2, 1시간 단위)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/79885736-1365-4d38-8805-25625f883f2d)
+<img src="https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/79885736-1365-4d38-8805-25625f883f2d" width="750" height="450"/>
