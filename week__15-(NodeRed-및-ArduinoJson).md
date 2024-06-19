@@ -29,7 +29,7 @@
          - 주소창에 localhost:1880 입력하여 Node-RED 실행 가능
 
 * Node-RED에서 직접 대시보드 설치하는 방법
-* node-red-dashboard 검색하여 다
+* node-red-dashboard 검색하여 다운로드
 ![15주차 nodered(1)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/347e49a9-250e-4b7e-bf59-0815d9f8f118)
 
 ![15주차 nodered(2)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/dd426e87-6efd-4789-a872-1748e870315e)
