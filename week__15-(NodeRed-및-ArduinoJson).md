@@ -58,10 +58,11 @@
 
 ![15주차 json](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/68d1673b-a40e-4609-a108-3ad4bc9166b1)
 
-* [Arduino Json](https://arduinojson.org/v6/assistant/#/) 에서 Processor, Mode, Input type 설정
+* [Arduino Json](https://arduinojson.org/v6/assistant/#/) 에서 Processor, Mode, Input type 설정(JSON 디코딩)
 * Processor: ESP32
 * Mode: Deserialize
 * Input type: char[N]
+* Deserialize(역직렬화): 문자열을 자바스크립트 객체로 변환, 저수준의 형식을 읽을 수 있는 객체나 기타 데이터 구조로 변환
 
 ![15주차 json(2)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/589867e3-88e5-40b6-aa18-bf0b588151bd)
 
@@ -127,10 +128,11 @@ void loop() {
 
 ![15주차 json(3)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/6442facc-9acd-48ea-818d-2cebab060690)
 
-* [Arduino Json](https://arduinojson.org/v6/assistant/#/) 에서 Processor, Mode, Input type 설정
+* [Arduino Json](https://arduinojson.org/v6/assistant/#/) 에서 Processor, Mode, Input type 설정(JSON 인코딩)
 * Processor: ESP32
 * Mode: Serialize
 * Input type: char[N]
+* Serialize(직렬화): 컴퓨터 메모리 상에 존재하는 객체를 문자열로 변환, 객체나 데이터 구조를 네트워크나 저장소를 통한 전송에 적합한 형식으로 변환
 
 ![15주차 json(4)](https://github.com/JINEEH/SmartDevice_JinHee/assets/100738657/988d6095-c85d-48b4-9513-798179342145)
 
